@@ -1,2 +1,33 @@
-http://line.ciao-ott.net
-00:1A:79:90:11:fc
+#EXTM3U url-tvg="https://iptv-org.github.io/iptv/index.m3u"
+#EXTINF:-1 group-title="AR┃ NETFLIX | نتفليكس",AR┃ NETFLIX HOME CINEMA HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=672115&extension=ts
+#EXTINF:-1 group-title="AR┃ NETFLIX | نتفليكس",AR┃ NETFLIX CINEMA HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=672114&extension=ts
+#EXTINF:-1 group-title="AR┃ NETFLIX | نتفليكس",AR┃ NETFLIX FILM HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=672107&extension=ts
+#EXTINF:-1 group-title="AR┃ NETFLIX | نتفليكس",AR┃ NETFLIX ACTION HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=672112&extension=ts
+#EXTINF:-1 group-title="AR┃ NETFLIX | نتفليكس",AR┃ NETFLIX COMEDY HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=672110&extension=ts
+#EXTINF:-1 group-title="AR┃ NETFLIX | نتفليكس",AR┃ NETFLIX FAMILY HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=672108&extension=ts
+#EXTINF:-1 group-title="AR┃ NETFLIX | نتفليكس",AR┃ NETFLIX DRAMA HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=672109&extension=ts
+#EXTINF:-1 group-title="AR┃ NETFLIX | نتفليكس",AR┃ NETFLIX MASRAHIAAT HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=672100&extension=ts
+#EXTINF:-1 group-title="AR┃ NETFLIX | نتفليكس",AR┃ NETFLIX CLASSIC HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=672101&extension=ts
+#EXTINF:-1 group-title="AR┃ NETFLIX | نتفليكس",AR┃ NETFLIX SHOW HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=672105&extension=ts
+#EXTINF:-1 group-title="AR┃ NETFLIX | نتفليكس",AR┃ NETFLIX AFLAM HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=672111&extension=ts
+#EXTINF:-1 group-title="AR┃ NETFLIX | نتفليكس",AR┃ NETFLIX ALWAN HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=672103&extension=ts
+#EXTINF:-1 group-title="AR┃ NETFLIX | نتفليكس",AR┃ NETFLIX ZAMAN HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=672102&extension=ts
+#EXTINF:-1 group-title="AR┃ NETFLIX | نتفليكس",AR┃ NETFLIX TIME HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=672104&extension=ts
+#EXTINF:-1 group-title="AR┃ NETFLIX | نتفليكس",AR┃ NETFLIX CIMA HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=672113&extension=ts
+#EXTINF:-1 group-title="AR┃ NETFLIX | نتفليكس",AR┃ NETFLIX MIX HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=672106&extension=ts
